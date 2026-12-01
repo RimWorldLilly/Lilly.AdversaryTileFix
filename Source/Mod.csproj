@@ -4,26 +4,19 @@
     <LangVersion>latest</LangVersion>
     <Nullable>disable</Nullable>
     <ImplicitUsings>disable</ImplicitUsings>
-    <EnableDefaultCompileItems>true</EnableDefaultCompileItems>
     <AssemblyName>Lilly.AdversaryTileFix</AssemblyName>
     <RootNamespace>Lilly.AdversaryTileFix</RootNamespace>
     <OutputPath>..\Assemblies\</OutputPath>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
   </PropertyGroup>
-
   <PropertyGroup>
     <GameRoot Condition="'$(GameRoot)' == ''">Y:\SteamLibrary\steamapps\common\RimWorld</GameRoot>
-    <HarmonyPath Condition="'$(HarmonyPath)' == ''">$(GameRoot)\Mods\Harmony\Current\Assemblies\0Harmony.dll</HarmonyPath>
+    <HarmonyPath Condition="'$(HarmonyPath)' == ''">$(GameRoot)\workshop\content\294100\2009463077\1.7\Assemblies\0Harmony.dll</HarmonyPath>
   </PropertyGroup>
-
   <ItemGroup>
     <Reference Include="Assembly-CSharp">
-      <HintPath>$(GameRoot)\RimWorldWin64_Data\Managed\Assembly-CSharp.dll</HintPath>
-      <Private>false</Private>
-    </Reference>
-    <Reference Include="UnityEngine.CoreModule">
-      <HintPath>$(GameRoot)\RimWorldWin64_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
+      <HintPath>$(GameRoot)\Assembly-CSharp.dll</HintPath>
       <Private>false</Private>
     </Reference>
     <Reference Include="0Harmony">
