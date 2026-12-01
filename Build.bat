@@ -3,18 +3,17 @@ setlocal
 
 set "ROOT=%~dp0"
 set "GAME_ROOT=Y:\SteamLibrary\steamapps\common\RimWorld"
-set "HARMONY_PATH=%GAME_ROOT%\Mods\Harmony\Current\Assemblies\0Harmony.dll"
+set "HARMONY_PATH=%GAME_ROOT%\workshop\content\294100\2009463077\1.7\Assemblies\0Harmony.dll"
 
-if not exist "%GAME_ROOT%\RimWorldWin64_Data\Managed\Assembly-CSharp.dll" (
-    echo ERROR: RimWorld Assembly-CSharp.dll not found under:
-    echo   %GAME_ROOT%
+if not exist "%GAME_ROOT%\Assembly-CSharp.dll" (
+    echo ERROR: RimWorld Assembly-CSharp.dll not found:
+    echo   %GAME_ROOT%\Assembly-CSharp.dll
     exit /b 1
 )
 
 if not exist "%HARMONY_PATH%" (
     echo ERROR: Harmony 0Harmony.dll not found:
     echo   %HARMONY_PATH%
-    echo Edit Build.bat and set HARMONY_PATH to your installed Harmony assembly.
     exit /b 1
 )
 
