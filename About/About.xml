@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Lilly - Adversary Tile Fix</name>
+  <author>Lilly</author>
+  <packageId>Lilly.AdversaryTileFix</packageId>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+    </li>
+    <li>
+      <packageId>Adversary</packageId>
+      <displayName>Adversary</displayName>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>Adversary</li>
+  </loadAfter>
+  <description>Compatibility patch for Adversary's legacy WorldObject tile access in RimWorld 1.7.</description>
+</ModMetaData>
