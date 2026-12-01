@@ -11,7 +11,7 @@
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
   </PropertyGroup>
   <PropertyGroup>
-    <GameRoot Condition="'$(GameRoot)' == ''">Y:\SteamLibrary\steamapps\common\RimWorld</GameRoot>
+    <GameRoot Condition="'$(GameRoot)' == ''">$(MSBuildThisFileDirectory)..\..\..</GameRoot>
     <HarmonyPath Condition="'$(HarmonyPath)' == ''">$(GameRoot)\workshop\content\294100\2009463077\1.7\Assemblies\0Harmony.dll</HarmonyPath>
   </PropertyGroup>
   <ItemGroup>
