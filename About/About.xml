@@ -12,13 +12,13 @@
       <displayName>Harmony</displayName>
     </li>
     <li>
-      <packageId>Adversary</packageId>
+      <packageId>Rob.Adversary</packageId>
       <displayName>Adversary</displayName>
     </li>
   </modDependencies>
   <loadAfter>
     <li>brrainz.harmony</li>
-    <li>Adversary</li>
+    <li>Rob.Adversary</li>
   </loadAfter>
   <description>Compatibility patch for Adversary's legacy WorldObject tile access in RimWorld 1.7.</description>
 </ModMetaData>
