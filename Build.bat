@@ -2,7 +2,8 @@
 setlocal
 
 set "ROOT=%~dp0"
-set "GAME_ROOT=Y:\SteamLibrary\steamapps\common\RimWorld"
+rem Expected layout: RimWorld\Mods\Lilly.AdversaryTileFix\Build.bat
+for %%I in ("%ROOT%..\..") do set "GAME_ROOT=%%~fI"
 set "HARMONY_PATH=%GAME_ROOT%\workshop\content\294100\2009463077\1.7\Assemblies\0Harmony.dll"
 
 if not exist "%GAME_ROOT%\Assembly-CSharp.dll" (
